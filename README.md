@@ -2,15 +2,16 @@
 
 **Project Overview**
 
-Computational fluid dynamics analysis of airflow around a NACA 6409 airfoil, focusing on 3D aerodynamic analysis and 2D verification.
+CFD analysis of the NACA 6409 airfoil at three angles of attack using 3D simulations and 2D verification in ANSYS Fluent.
 
 **Methodology**
 
-- 3D geometry and computational domain development
-- Mesh generation and refinement
-- ANSYS Fluent simulation setup and execution
-- Aerodynamic flow visualisation and post-processing
-- 2D verification using geometry and mesh developed by other group members
+- 3D geometry, computational domain and mesh development
+- 3D Fluent simulation setup and execution
+- 2D Fluent simulations using geometry and mesh developed by other group members
+- Comparison of lift, drag and pitching moment coefficients
+- Velocity and static pressure contour analysis
+- Comparison with benchmark data
 
 **Software**
 
@@ -25,8 +26,6 @@ Computational fluid dynamics analysis of airflow around a NACA 6409 airfoil, foc
 **Year:** Year 4 (2026–2027)
 
 **Project Type:** Group
-
-
 
 **Project Files**
 
