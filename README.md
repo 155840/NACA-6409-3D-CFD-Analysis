@@ -26,3 +26,8 @@ Computational fluid dynamics analysis of airflow around a NACA 6409 airfoil, foc
 
 **Project Type:** Group
 
+
+
+**Project Files**
+
+The individual 3D ANSYS project files are distributed through [Releases](https://github.com/155840/NACA-6409-3D-CFD-Analysis/releases). The 2D project files and group report are not included.
